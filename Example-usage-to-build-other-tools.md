@@ -77,7 +77,7 @@ allocatables currently in scope, and assert that all are unallocated at the end
 of the program unit. Fortran being highly procedural means it lends itself to
 monadic program composition, so we first design a monad that supports tracking
 allocatables. (We use the `effectful` effect library here, but the details are
-insignificant). The full code listing is available online.\footnote{\url{https://github.com/camfort/allocate-analysis-example}}
+insignificant). The full code listing is [available online](https://github.com/camfort/allocate-analysis-example).
 
 ```haskell
 import qualified Language.Fortran.AST as F
